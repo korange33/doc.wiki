@@ -13,4 +13,4 @@ Sur le [site](http://e3d-online.com/) :
 
 * Total : £140.4 (environ 177 €)
 
-* ??? Kit soudure 117 € http://www.generationrobots.com/fr/401051-kit-de-base-pour-la-soudure.html?search_query=soudure&results=94
+*  117 € [Kit soudure] (http://www.generationrobots.com/fr/401051-kit-de-base-pour-la-soudure.html?search_query=soudure&results=94) *Est-ce nécessaire ???*
